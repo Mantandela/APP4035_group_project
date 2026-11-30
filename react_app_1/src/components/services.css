@@ -1,0 +1,21 @@
+.services{
+    padding: 60px, 40px;
+    background-color: #f5f7f5fa;
+    text-align: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.services h2{
+    color: black;
+    font-size: 32px;
+    margin: 5px;
+}
+
+.card_container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}

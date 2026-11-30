@@ -1,0 +1,29 @@
+.dashboard {
+  min-height: 100vh;
+  background-color: #f3f5f9;
+  padding: 35px 25px;
+  font-family: Arial, sans-serif;
+  color: #222222;
+}
+.dashboard-container { max-width: 1100px; margin: 0 auto; }
+.dashboard-header {
+  background-color: #18365b;
+  color: white;
+  padding: 30px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+.dashboard-header h1 { font-size: 28px; margin: 0 0 10px; color: white; }
+.dashboard-header p { font-size: 15px; color: #e1eaf4; margin: 0; }
+.dashboard-status {
+  background-color: #ffffff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+.dashboard-error { color: #b42318; }
+@media (max-width: 600px) {
+  .dashboard { padding: 15px; }
+  .dashboard-header { padding: 20px; }
+  .dashboard-header h1 { font-size: 22px; }
+}

@@ -1,0 +1,72 @@
+.loginPage {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  background: #f1f5f9;
+}
+.loginCard {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 420px;
+  padding: 32px;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+.loginCard h1 { margin: 0 0 10px; color: #16324f; text-align: center; }
+.loginCard p { margin: 0 0 24px; color: #64748b;text-align: center; }
+.loginfield { margin-bottom: 20px; }
+.loginfield label {
+  display: block;
+  margin-bottom: 8px;
+  color: #334155;
+  font-weight: bold;
+}
+.loginfield input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  background: white;
+  color: #16324f;
+  font-size: 16px;
+}
+.loginfield input:focus {
+  outline: 2px solid #93c5fd;
+  border-color: #2563eb;
+}
+.form button {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 7px;
+  background: #16324f;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.form button:hover { background: #24517d; }
+.form button:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 3px;
+}
+
+.signuptext{
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    gap: 8px;
+}
+.signuptext button{
+    border: none;
+    background: white;
+    cursor: pointer;
+    font-weight: 400;
+    text-decoration: underline;
+}

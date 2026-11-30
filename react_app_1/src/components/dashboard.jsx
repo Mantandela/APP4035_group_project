@@ -1,0 +1,49 @@
+import { useState, useEffect } from "react";
+import EventRegistration from "./EventRegistration";
+import RegistrationList from "./RegistrationList";
+import "./dashboard.css";
+
+function Dashboard() {
+  const [students, setStudents] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
+
+  const fetchRegistrations = async () => {
+    try {
+      setError("");
+      const response = await fetch("http://localhost:3000/registrations");
+      if (!response.ok) throw new Error("Failed to load registrations");
+      const data = await response.json();
+      setStudents(data);
+    } catch (error) {
+      console.error(error);
+      setError("Unable to load registrations");
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  useEffect(() => {
+    fetchRegistrations();
+  }, []);
+
+  return (
+    <div className="dashboard">
+      <div className="dashboard-container">
+        <div className="dashboard-header">
+          <h1>University ICT Club Dashboard</h1>
+          <p>Register for upcoming events and view students who have registered.</p>
+        </div>
+        <EventRegistration onRegistrationSaved={fetchRegistrations} />
+        {loading ? (
+          <div className="dashboard-status">Loading registrations...</div>
+        ) : error ? (
+          <div className="dashboard-status dashboard-error">{error}</div>
+        ) : (
+          <RegistrationList students={students} />
+        )}
+      </div>
+    </div>
+  );
+}
+export default Dashboard;
