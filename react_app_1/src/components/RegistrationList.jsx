@@ -1,6 +1,6 @@
 import "./RegistrationList.css";
 
-function RegistrationList({ students, onEdit }) {
+function RegistrationList({ students, onEdit, onDelete}) {
   return (
     <div className="registration-list-card">
       <h2>Registered Students</h2>
@@ -35,6 +35,10 @@ function RegistrationList({ students, onEdit }) {
                     <button className="edit-button" type="button" onClick={() => { onEdit(student); window.scrollTo(0, 0); }}>
                       Edit
                     </button>
+                    <button className="delete-button" type="button" onClick={() => onDelete(student)}>
+                      Delete
+                    </button>
+                     
                   </td>
                 </tr>
               ))}

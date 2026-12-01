@@ -90,4 +90,25 @@ router.put("/:id", async (req, res) => { // third route for editing a registrati
   }
 });
 
+// Delete route for removing a registration from the DB
+
+router.delete("/:id", async (req, res) => { // fourth route for deleting a registration
+  try {
+    if (!ObjectId.isValid(req.params.id)) { // check the id is a real MongoDB id
+      return res.status(400).json({ message: "Invalid registration id" });
+    }
+    const registrations = req.app.locals.db.collection("registrations");
+    const result = await registrations.deleteOne({ _id: new ObjectId(req.params.id) });
+    if (result.deletedCount === 0) { // nothing was deleted, so the id was not found
+      return res.status(404).json({ message: "Registration not found" });
+    }
+    res.status(200).json({ message: "Registration deleted successfully" });
+  }
+
+  catch (error) {
+    console.error(error);
+    res.status(500).json({ message: "Failed to delete registration" });
+  }
+});
+
 module.exports = router;

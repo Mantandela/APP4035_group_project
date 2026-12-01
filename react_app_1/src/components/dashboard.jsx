@@ -24,6 +24,30 @@ function Dashboard() {
     }
   };
 
+   const handleDelete = async (student) => {
+    if (!window.confirm("Delete the registration for " + student.name + "?")) {
+      return; // user clicked Cancel
+    }
+    try {
+      const response = await fetch("http://localhost:3000/registrations/" + student._id, {
+        method: "DELETE"
+      });
+      const data = await response.json();
+      if (!response.ok) {
+        alert(data.message);
+        return;
+      }
+      // if this student was open in the form, stop editing them
+      if (editingStudent && editingStudent._id === student._id) {
+        setEditingStudent(null);
+      }
+      fetchRegistrations(); // reload the table
+    } catch (error) {
+      console.error(error);
+      alert("Unable to connect to the server");
+    }
+  };
+
   useEffect(() => {
     fetchRegistrations();
   }, []);
