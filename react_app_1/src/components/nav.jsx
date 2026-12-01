@@ -1,4 +1,4 @@
-import logo from '../assets/logo.png'
+import logo from '../assets/usiu_logo.jpeg'
 import './nav.css'
 import {Link} from 'react-router'
 

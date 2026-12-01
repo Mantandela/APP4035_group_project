@@ -36,3 +36,18 @@
     font-size: 13px;
   }
 }
+.edit-button{
+    background-color: white;
+    color: #13305f;
+    border: 1px solid #13305f;
+    padding: 7px 16px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.edit-button:hover{
+    background-color: #13305f;
+    color: white;
+}

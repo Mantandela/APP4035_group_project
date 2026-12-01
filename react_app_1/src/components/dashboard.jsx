@@ -7,6 +7,7 @@ function Dashboard() {
   const [students, setStudents] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
+  const [editingStudent, setEditingStudent] = useState(null); // the registration being edited, null when adding a new one
 
   const fetchRegistrations = async () => {
     try {
@@ -34,13 +35,17 @@ function Dashboard() {
           <h1>University ICT Club Dashboard</h1>
           <p>Register for upcoming events and view students who have registered.</p>
         </div>
-        <EventRegistration onRegistrationSaved={fetchRegistrations} />
+        <EventRegistration
+          onRegistrationSaved={fetchRegistrations}
+          editingStudent={editingStudent}
+          onEditDone={() => setEditingStudent(null)}
+        />
         {loading ? (
           <div className="dashboard-status">Loading registrations...</div>
         ) : error ? (
           <div className="dashboard-status dashboard-error">{error}</div>
         ) : (
-          <RegistrationList students={students} />
+          <RegistrationList students={students} onEdit={setEditingStudent} />
         )}
       </div>
     </div>

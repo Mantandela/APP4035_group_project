@@ -1,7 +1,7 @@
 import Card from './card.jsx'
 import webImage from '../assets/webdev.jpeg'
 import DST from '../assets/dst.jpeg'
-import programming from '../assets/programming.jpeg'
+import programming from '../assets/programing.jpeg'
 import './services.css'
 
 export default function Services(){

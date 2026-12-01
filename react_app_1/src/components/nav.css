@@ -2,7 +2,7 @@
     display: flex;
     justify-content: space-between;
     padding: 10px 40px;
-    background-color:aquamarine
+    background-color:rgb(38, 76, 170)
 }
 .logo{
     width: 100px;
@@ -19,7 +19,7 @@
 
 .links{
     text-decoration: none;
-    color: brown;
+    color: white;
     font-size: 18px;
     font-weight: 700;
 }

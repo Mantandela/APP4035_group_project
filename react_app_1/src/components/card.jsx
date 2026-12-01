@@ -12,9 +12,8 @@ export default function Card({image, title, description}){
 
      <div className="card_content">
         <h3>{title}</h3>
-        {showDetails && <p>{description}</p>}
-        <button id='card_button' onClick={()=>{ setshowDetails(!showDetails)}}> 
-          { showDetails ? "Show Less" : "Show More"}
+         <p>{description}</p>
+        <button id='card_button' onClick={()=>{ setshowDetails(!showDetails)}}>Join Club
         </button>
         </div>         
       </div>

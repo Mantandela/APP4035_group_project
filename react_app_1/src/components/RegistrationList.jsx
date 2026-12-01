@@ -1,6 +1,6 @@
 import "./RegistrationList.css";
 
-function RegistrationList({ students }) {
+function RegistrationList({ students, onEdit }) {
   return (
     <div className="registration-list-card">
       <h2>Registered Students</h2>
@@ -13,14 +13,29 @@ function RegistrationList({ students }) {
         <div className="table-container">
           <table className="registration-table">
             <thead>
-              <tr><th>Student Name</th><th>Department</th><th>Event</th></tr>
+              <tr>
+                <th>Student Name</th>
+                <th>Faculty</th>
+                <th>E-mail</th> 
+                <th>Clubs Selected</th>
+                <th>Role</th>
+                <th>Actions</th>
+                 </tr>
             </thead>
+            
             <tbody>
               {students.map((student) => (
                 <tr key={student._id}>
                   <td>{student.name}</td>
                   <td>{student.department}</td>
-                  <td>{student.event}</td>
+                  <td>{student.email}</td>
+                  <td>{student.clubs && student.clubs.join(", ")}</td>
+                  <td>{student.role}</td>
+                  <td>
+                    <button className="edit-button" type="button" onClick={() => { onEdit(student); window.scrollTo(0, 0); }}>
+                      Edit
+                    </button>
+                  </td>
                 </tr>
               ))}
             </tbody>
