@@ -1,70 +1,146 @@
+
+/* Main registration card */
 .registration-list-card {
-  background-color: #ffffff;
-  padding: 30px;
-  border-radius: 10px;
-  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
 }
-.registration-list-card h2 { color: #18365b; font-size: 23px; margin: 0 0 10px; }
-.registration-list-description { color: #555555; font-size: 14px; margin-bottom: 20px; }
-.table-container { width: 100%; overflow-x: auto; }
-.registration-table { width: 100%; border-collapse: collapse; font-size: 14px; }
-.registration-table thead { background-color: #eaf1f8; }
+
+/* Heading */
+.registration-list-card h2 {
+    color: #18365b;
+    font-size: 23px;
+    margin: 0 0 10px;
+}
+
+/* Description */
+.registration-list-description {
+    color: #555555;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Table container */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Registration table */
+.registration-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.registration-table thead {
+    background-color: #eaf1f8;
+}
+
 .registration-table th {
-  padding: 14px;
-  text-align: left;
-  font-weight: 600;
-  color: #18365b;
-  border-bottom: 2px solid #d6e0ec;
+    padding: 14px;
+    text-align: left;
+    font-weight: 600;
+    color: #18365b;
+    border-bottom: 2px solid #d6e0ec;
 }
+
 .registration-table td {
-  padding: 14px;
-  color: #333333;
-  border-bottom: 1px solid #eeeeee;
+    padding: 14px;
+    color: #333333;
+    border-bottom: 1px solid #eeeeee;
+    vertical-align: middle;
 }
-.registration-table tbody tr:hover { background-color: #f5f8fc; }
-.empty-message {
-  padding: 20px;
-  text-align: center;
-  color: #666666;
-  background-color: #f7f8fa;
-  border-radius: 6px;
+
+.registration-table tbody tr:hover {
+    background-color: #f5f8fc;
 }
-@media (max-width: 600px) {
-  .registration-list-card { padding: 20px; }
-  .registration-table th, .registration-table td {
-    padding: 10px;
+
+/* Actions column */
+.action-buttons {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px !important;
+    white-space: nowrap;
+}
+
+/* Shared button styling */
+.action-buttons .edit-button,
+.action-buttons .delete-button {
+    width: 85px !important;
+    height: 36px !important;
+    min-width: 85px;
+    padding: 0;
+    margin: 0 !important;
+    border-radius: 6px;
     font-size: 13px;
-  }
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-sizing: border-box;
+    transition: background-color 0.2s ease, color 0.2s ease;
 }
-.edit-button{
-    background-color: white;
+
+/* Edit button */
+.action-buttons .edit-button {
+    background-color: #ffffff;
     color: #13305f;
     border: 1px solid #13305f;
-    padding: 7px 16px;
-    border-radius: 6px;
-    font-size: 13px;
-    font-weight: 600;
-    cursor: pointer;
 }
 
-.edit-button:hover{
+.action-buttons .edit-button:hover {
     background-color: #13305f;
-    color: white;
+    color: #ffffff;
 }
 
-.delete-button{
-    background-color: white;
+/* Delete button */
+.action-buttons .delete-button {
+    background-color: #ffffff;
     color: #b42318;
     border: 1px solid #b42318;
-    padding: 7px 16px;
-    margin-left: 8px;
-    border-radius: 6px;
-    font-size: 13px;
-    font-weight: 600;
-    cursor: pointer;
 }
 
-.delete-button:hover{
+.action-buttons .delete-button:hover {
     background-color: #b42318;
-    color: white;
+    color: #ffffff;
+}
+
+/* Empty registration message */
+.empty-message {
+    padding: 20px;
+    text-align: center;
+    color: #666666;
+    background-color: #f7f8fa;
+    border-radius: 6px;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    .registration-list-card {
+        padding: 20px;
+    }
+
+    .registration-table th,
+    .registration-table td {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .action-buttons {
+        gap: 10px !important;
+    }
+
+    .action-buttons .edit-button,
+    .action-buttons .delete-button {
+        width: 75px !important;
+        min-width: 75px;
+        height: 34px !important;
+        font-size: 12px;
+    }
 }
