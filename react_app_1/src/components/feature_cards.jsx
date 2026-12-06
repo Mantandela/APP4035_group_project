@@ -1,8 +1,6 @@
 import './feature_cards.css'
 
-// Reusable card used in two places on the home page:
-//  - "What you can do"  -> pass an `icon` (and an optional colour `theme`)
-//  - "How it works"     -> pass a `step` number instead of an icon
+
 export default function Feature({icon, step, theme = 'blue', title, description}){
     return(
       <div className={step ? 'feature feature_step' : 'feature'}>

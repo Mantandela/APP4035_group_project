@@ -25,6 +25,8 @@
     margin-bottom: 10px;
    align-items: center;
    text-align: center;
+   font-family: Arial, Helvetica, sans-serif;
+   line-height: 1.3;
     
 }
 
@@ -44,4 +46,47 @@
 
 #card_button:hover{
     background: #43596e;
+}
+
+/* ---------- Show / hide details (used on the services page) ---------- */
+.card_details_toggle{
+    width: 100%;
+    padding: 10px;
+    margin-top: 14px;
+    background: transparent;
+    border: 2px solid #24517d;
+    border-radius: 7px;
+    color: #24517d;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.card_details_toggle:hover{
+    background: #eef3f9;
+}
+
+.card_details{
+    margin-top: 12px;
+    padding: 14px 16px;
+    background: #f5f7fb;
+    border-left: 4px solid #f5b700;
+    border-radius: 8px;
+    text-align: left;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #1b2333;
+}
+
+.card_details p{
+    margin: 0 0 6px;
+}
+
+.card_details ul{
+    margin: 8px 0 0;
+    padding-left: 18px;
+}
+
+.card_details li{
+    margin-bottom: 4px;
 }

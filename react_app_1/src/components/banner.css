@@ -42,11 +42,11 @@ main{
 .banner{
     background-color: #13305f;
     color: white;
-    padding: 80px 40px 100px;
+    padding: 80px 12px;
 }
 
 .banner_container{
-    max-width: 1140px;
+    max-width: 1500px;
     margin: 0 auto;
     display: flex;
     align-items: center;
@@ -101,12 +101,12 @@ main{
 
 .features{
     background-color: #f5f7fb;
-    padding: 80px 40px;
+    padding: 80px 12px;
     border-bottom: 1px solid #e6e9f0;
 }
 
 .features_container{
-    max-width: 1140px;
+    max-width: 1500px;
     margin: 0 auto;
 }
 
@@ -135,13 +135,13 @@ main{
 
 
 .clubs{
-    padding: 80px 40px;
+    padding: 80px 12px;
     background-color: white;
     border-bottom: 1px solid #e6e9f0;
 }
 
 .clubs_container{
-    max-width: 1140px;
+    max-width: 1500px;
     margin: 0 auto;
 }
 
@@ -170,18 +170,47 @@ main{
 
 .clubs_grid{
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 18px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
     margin-top: 40px;
 }
 
+.clubs_grid .card{
+    width: auto;
+}
+
+.clubs_more{
+    display: inline-block;
+    margin-top: 32px;
+    font-size: 17px;
+    font-weight: 600;
+    color: #13305f;
+    text-decoration: none;
+    border-bottom: 2px solid #f5b700;
+    padding-bottom: 2px;
+}
+
+.clubs_more:hover{
+    color: #a37800;
+}
+
+.clubs_grid .card_content{
+    padding: 16px;
+}
+
+.clubs_grid .card_content h3{
+    font-size: clamp(15px, 1.25vw, 18px);
+    margin-left: 0;
+    margin-right: 0;
+}
+
 .steps{
-    padding: 80px 40px;
+    padding: 80px 12px;
     background-color: white;
 }
 
 .steps_container{
-    max-width: 1140px;
+    max-width: 1500px;
     margin: 0 auto;
 }
 
@@ -211,12 +240,12 @@ main{
 }
 
 .cta{
-    padding: 40px 40px 100px;
+    padding: 40px 12px 100px;
     background-color: white;
 }
 
 .cta_box{
-    max-width: 1140px;
+    max-width: 1500px;
     margin: 0 auto;
     background-color: #13305f;
     color: white;

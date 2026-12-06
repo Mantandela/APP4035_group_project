@@ -1,29 +1,149 @@
-
-.services {
-    padding: 60px 40px;
-    background-color: #f5f7f5fa;
-    text-align: center;
-    margin-top: 30px;
+.services{
+    font-family: 'Inter', Arial, sans-serif;
+    color: #1b2333;
     width: 100%;
     box-sizing: border-box;
 }
 
-.services h2 {
-    color: black;
-    font-size: 32px;
-    margin: 5px 0 30px;
+.services_container{
+    max-width: 1500px;
+    margin: 0 auto;
 }
 
-.card_container {
+/* ---------- Header ---------- */
+.services_hero{
+    background-color: #13305f;
+    color: white;
+    padding: 64px 12px;
+}
+
+.services_label{
+    color: #f5b700;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.services_hero h1{
+    font-size: 44px;
+    line-height: 1.15;
+    margin-bottom: 16px;
+}
+
+.services_intro{
+    max-width: 640px;
+    font-size: 17px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 28px;
+}
+
+.services_stats{
+    list-style: none;
     display: flex;
-    justify-content: center;
-    align-items: stretch;
-    gap: 25px;
-    flex-wrap: nowrap;
-    width: 100%;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 0;
+    margin: 0;
 }
 
-.card_container .card {
-    flex: 1;
-    min-width: 0;
+.services_stats li{
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    padding: 12px 20px;
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.services_stats strong{
+    color: #f5b700;
+    font-size: 20px;
+    margin-right: 4px;
+}
+
+/* ---------- Sections ---------- */
+.services_section{
+    padding: 64px 12px;
+    background-color: white;
+}
+
+.services_section_alt{
+    background-color: #f5f7fb;
+    border-top: 1px solid #e6e9f0;
+}
+
+.services_section h2{
+    font-size: 34px;
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.services_subtitle{
+    color: #5b6475;
+    font-size: 16px;
+    margin-bottom: 32px;
+}
+
+/* Cards wrap onto new rows and the last row is centred.
+   Clubs show 3 per row, workshops 4 per row. */
+.card_container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    align-items: flex-start;   /* opening one card's details does not stretch the others */
+}
+
+.card_container .card{
+    width: auto;
+    flex: 0 1 calc((100% - 40px) / 3);
+    background: white;
+}
+
+.card_container_four .card{
+    flex-basis: calc((100% - 60px) / 4);
+}
+
+.card_container .card_image{
+    height: 220px;
+}
+
+.card_container .card_content{
+    padding: 18px;
+}
+
+.card_container .card_content h3{
+    font-size: 19px;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.card_container .card_content > p{
+    color: #5b6475;
+    line-height: 1.5;
+}
+
+@media (max-width: 1000px){
+    .card_container .card,
+    .card_container_four .card{
+        flex-basis: calc((100% - 20px) / 2);
+    }
+}
+
+@media (max-width: 640px){
+    .services_hero h1{
+        font-size: 32px;
+    }
+
+    .services_section h2{
+        font-size: 28px;
+    }
+
+    .card_container .card,
+    .card_container_four .card{
+        flex-basis: 100%;
+    }
 }

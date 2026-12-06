@@ -91,7 +91,7 @@ return(
             <div className="clubs_container">
                 <p className="clubs_label">Clubs</p>
                 <h2 className="clubs_title">Explore clubs at USIU-A</h2>
-                <p className="clubs_subtitle">From code to theatre to the court — find the community where you belong.</p>
+                <p className="clubs_subtitle">From code to theatre to the court, find the community where you belong.</p>
 
                 <div className="clubs_grid">
                     <Card 
@@ -101,17 +101,16 @@ return(
                      />
                     
                     <Card 
-                    image={Science}
-                    title={"Business Club"}
-                    description={"Turn business ideas into social impact projects that serve local communities."}
-
-                    />
-                
-                    <Card 
                      image={Model}
                      title={"Model United Nations"}
                      description={"Debate global issues, draft resolutions and represent countries at conferences."}
                     />
+                    <Card 
+                     image={Science}
+                     title={"Business Club"}
+                     description={"Turn business ideas into social impact projects that serve local communities."}
+                    />
+
 
                     <Card 
                      image={Basketball}
@@ -120,6 +119,8 @@ return(
                     />
 
                 </div>
+
+                <Link to="/services" className="clubs_more">Explore all clubs →</Link>
             </div>
         </section>
 
